@@ -1,0 +1,7 @@
+INFO:search_engine_backend:Loaded 770 publications
+INFO:search_engine_backend:Built TF-IDF index with shape (770, 5000)
+INFO:     Started server process [5651]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50938 - "GET / HTTP/1.1" 200 OK
